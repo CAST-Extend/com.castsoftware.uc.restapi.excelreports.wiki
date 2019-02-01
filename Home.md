@@ -64,16 +64,21 @@ Once registered, you need to configure the batch file with your connection param
 
 <a name="operation"></a>
 # Operation instructions
-N/A
-<a name="preparation"></a>
-## Source preparation and analysis configuration instructions
-N/A
-<a name="analysis"></a>
-## Analysis processing
-N/A
-<a name="checks"></a>
-## Checks to be performed upon analysis
-N/A
+Requires a Java runtime 8
+
+Open one of the 4 template .bat file provided
+If  you don't have JAVA_HOME env variable already defined, define the JAVA_HOME
+### Configure below variables : 
+#### URL : Health or Engineering dashboard rest URL
+#### AEDDOMAINS : list of engineering domains (central schemas), separated by a comma
+#### USER : username
+#### PASSWORD : user password
+#### REPORTTYPE : do not change. 4 possible values Metrics_FullReport / Metrics_KPIReport / QR_FullReport / QR_SimpleReport
+#### ENVIRONMENT : environment type (DEMO, DEV, PROD ...)
+#### PROCESSAPPLICATION_FILTER : filter containing the list of application name to process. If empty, all applications will be processed
+#### VERSION_FILTER : filter to process only the last snapshot, the last two or all snapshots. Default if empty : last snapshot
+
+### Run the batch file and open the Excel file generated in the same folder
 
 <a name="expect"></a>
 # What results can you expect?
