@@ -101,6 +101,8 @@ N/A
 
 <a name="rn"></a>
 # Release Notes
+## Version 1.4.8
+* Minor fixes on configuration parameters
 ## Version 1.4.7
 * Minor change on license file
 ## Version 1.4.6
