@@ -101,6 +101,8 @@ N/A
 
 <a name="rn"></a>
 # Release Notes
+## Version 1.4.9
+* Add the extension id in the HTTP header X-Client
 ## Version 1.4.8
 * Minor fixes on configuration parameters
 ## Version 1.4.7
